@@ -178,9 +178,3 @@ pub fn parse_u8(s: &str) -> Result<u8, ParseErr> {
 /// A parse failure.
 #[derive(Debug)]
 pub struct ParseErr;
-
-impl From<ParseErr> for std::io::Error {
-    fn from(_: ParseErr) -> Self {
-        std::io::Error::other("bad number")
-    }
-}
