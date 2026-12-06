@@ -62,9 +62,10 @@ pub struct Pair(pub u8, pub u8);
 /// A shared value.
 pub struct Shared {
     pub n: u8,
+    rc: std::rc::Rc<()>,
 }
 
 /// Returns a shared value.
 pub fn shared() -> Shared {
-    Shared { n: 1 }
+    Shared { n: 1, rc: std::rc::Rc::new(()) }
 }
