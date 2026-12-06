@@ -81,6 +81,6 @@ pub enum Code {
 }
 
 /// Wraps a value.
-pub fn wrap<T: Clone>(t: T) -> Option<T> {
-    Some(t)
+pub fn wrap<T: Clone>(value: T) -> Option<T> {
+    Some(value)
 }
