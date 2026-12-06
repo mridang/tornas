@@ -17,5 +17,5 @@ serde_json = "1"
 tracing = "0.1"
 
 [features]
-default = ["extra"]
+default = []
 extra = []
