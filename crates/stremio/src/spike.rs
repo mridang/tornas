@@ -72,6 +72,8 @@ pub fn shared() -> Shared {
 
 /// A source.
 pub trait Source {
+    /// Limit.
+    const LIMIT: u8 = 3;
     /// Reads a value.
     fn read(&self) -> u8;
 }
