@@ -169,11 +169,3 @@ pub fn first_str<'a>(s: &'a str) -> &'a str {
 pub fn extra_only() -> u8 {
     3
 }
-
-/// Yields one.
-#[macro_export]
-macro_rules! spike_one {
-    () => {
-        1u8
-    };
-}
