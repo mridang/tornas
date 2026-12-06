@@ -15,3 +15,14 @@ fn inner() -> u32 {
 pub(crate) fn pong() -> u32 {
     2
 }
+
+/// A mode.
+pub enum Mode {
+    Fast,
+    Slow,
+}
+
+/// Returns a mode.
+pub fn mode() -> Mode {
+    Mode::Fast
+}
