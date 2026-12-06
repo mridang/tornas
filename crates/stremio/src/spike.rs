@@ -141,6 +141,9 @@ pub struct Cursor {
 }
 
 /// Keeps a value.
-pub fn keep<T>(t: T) -> T {
+pub fn keep<T>(t: T) -> T
+where
+    T: std::fmt::Debug,
+{
     t
 }
