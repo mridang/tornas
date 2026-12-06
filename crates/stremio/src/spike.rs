@@ -41,7 +41,7 @@ pub fn cap() -> u8 {
 
 /// A counter.
 pub struct Counter {
-    pub n: u8,
+    n: u8,
 }
 
 impl Counter {
