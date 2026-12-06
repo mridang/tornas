@@ -79,3 +79,8 @@ pub enum Code {
     A = 10,
     B = 2,
 }
+
+/// Wraps a value.
+pub fn wrap<T>(t: T) -> Option<T> {
+    Some(t)
+}
