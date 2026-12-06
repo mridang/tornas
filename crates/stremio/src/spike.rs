@@ -139,3 +139,11 @@ pub struct Buf<const N: usize> {
 pub struct Cursor {
     pub pos: usize,
 }
+
+/// Keeps a value.
+pub fn keep<T>(t: T) -> T
+where
+    T: Clone,
+{
+    t
+}
