@@ -149,6 +149,6 @@ where
 }
 
 /// Yields bytes.
-pub fn bytes() -> impl Iterator<Item = u16> {
+pub fn bytes() -> std::ops::Range<u16> {
     0..3u16
 }
