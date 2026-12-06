@@ -154,6 +154,6 @@ pub fn bytes() -> std::ops::Range<u16> {
 }
 
 /// Shows a value.
-pub fn show<T: std::fmt::Display>(t: T) -> String {
+pub fn show(t: impl std::fmt::Display) -> String {
     t.to_string()
 }
