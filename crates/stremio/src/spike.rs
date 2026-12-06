@@ -58,3 +58,13 @@ pub fn find(n: u8) -> u8 {
 
 /// A pair.
 pub struct Pair(pub u8, pub u8);
+
+/// A shared value.
+pub struct Shared {
+    pub n: u8,
+}
+
+/// Returns a shared value.
+pub fn shared() -> Shared {
+    Shared { n: 1 }
+}
