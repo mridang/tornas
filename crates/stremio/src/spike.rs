@@ -26,3 +26,10 @@ pub enum Mode {
 pub fn mode() -> Mode {
     Mode::Fast
 }
+
+/// A rank.
+#[repr(u8)]
+pub enum Rank {
+    High = 1,
+    Low = 2,
+}
