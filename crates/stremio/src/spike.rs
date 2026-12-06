@@ -3,5 +3,9 @@
 
 /// Returns the value one.
 pub fn ping() -> u32 {
+    inner()
+}
+
+fn inner() -> u32 {
     1
 }
