@@ -97,3 +97,14 @@ impl Source for Mode {
         2
     }
 }
+
+/// A gem.
+#[derive(Clone, Copy, Debug, PartialEq, Default, Hash)]
+pub struct Gem {
+    pub w: u8,
+}
+
+/// Returns a gem.
+pub fn gem() -> Gem {
+    Gem { w: 1 }
+}
