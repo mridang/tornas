@@ -108,3 +108,9 @@ pub struct Gem {
 pub fn gem() -> Gem {
     Gem { w: 1 }
 }
+
+/// A step.
+pub enum Step {
+    Up(u8),
+    Down,
+}
