@@ -129,3 +129,8 @@ pub struct Bag<T = u8> {
     pub v: u8,
     _p: std::marker::PhantomData<T>,
 }
+
+/// A buffer.
+pub struct Buf {
+    pub data: [u8; 4],
+}
