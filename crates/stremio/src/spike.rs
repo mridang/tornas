@@ -66,6 +66,7 @@ pub struct Point {
 }
 
 /// A level.
+#[non_exhaustive]
 pub enum Level {
     Low,
     Mid,
