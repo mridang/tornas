@@ -86,6 +86,6 @@ pub fn wrap<T: Clone>(value: T) -> Option<T> {
 }
 
 /// Adds.
-pub fn add(a: u32, b: u32) -> u32 {
-    a + b
+pub fn add(a: u32, b: u64) -> u32 {
+    a + b as u32
 }
