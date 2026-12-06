@@ -25,15 +25,6 @@ pub struct Square {
 
 impl private::Sealed for Square {}
 
-impl Shape for Square {
-    fn area(&self) -> f64 {
-        self.side * self.side
-    }
-
-    fn name(&self) -> String {
-        String::from("square")
-    }
-}
 
 /// Sealing module.
 pub mod private {
