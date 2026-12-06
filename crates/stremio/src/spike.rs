@@ -57,4 +57,4 @@ pub fn find(n: u8) -> u8 {
 }
 
 /// A pair.
-pub struct Pair(pub u8);
+pub struct Pair(pub u8, pub u8);
