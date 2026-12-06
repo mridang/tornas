@@ -123,3 +123,8 @@ pub mod nested {
 }
 
 pub use self::nested::deep as far;
+
+/// A bag.
+pub struct Bag {
+    pub v: u8,
+}
