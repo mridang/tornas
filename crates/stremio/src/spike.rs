@@ -147,3 +147,8 @@ where
 {
     t
 }
+
+/// Yields bytes.
+pub fn bytes() -> impl Iterator<Item = u8> {
+    0..3u8
+}
