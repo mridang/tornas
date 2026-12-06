@@ -51,12 +51,6 @@ pub fn secret() -> u32 {
     4
 }
 
-impl Square {
-    /// Scales the side.
-    pub fn scale(k: f64) -> f64 {
-        k
-    }
-}
 
 /// A point.
 pub struct Point {
