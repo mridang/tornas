@@ -14,3 +14,9 @@ pub fn pong() -> u32 {
 pub trait Shape {
     fn area(&self) -> f64;
 }
+
+/// A square.
+#[derive(Debug)]
+pub struct Square {
+    pub side: f64,
+}
