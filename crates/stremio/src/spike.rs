@@ -38,3 +38,15 @@ pub enum Rank {
 pub fn cap() -> u8 {
     5
 }
+
+/// A counter.
+pub struct Counter {
+    pub n: u8,
+}
+
+impl Counter {
+    /// Reads the count.
+    pub fn value(&self) -> u8 {
+        self.n
+    }
+}
