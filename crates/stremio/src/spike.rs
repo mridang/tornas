@@ -125,7 +125,7 @@ pub mod nested {
 pub use self::nested::deep as far;
 
 /// A bag.
-pub struct Bag<T> {
+pub struct Bag<T = u8> {
     pub v: u8,
     _p: std::marker::PhantomData<T>,
 }
