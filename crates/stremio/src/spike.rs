@@ -52,10 +52,6 @@ impl Counter {
 }
 
 /// Finds a value.
-pub fn find(n: u8) -> Option<u8> {
-    if n > 0 {
-        Some(n)
-    } else {
-        None
-    }
+pub fn find(n: u8) -> u8 {
+    n
 }
