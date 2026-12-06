@@ -64,3 +64,9 @@ pub struct Point {
     y: f64,
     pub z: f64,
 }
+
+/// A level.
+pub enum Level {
+    Low,
+    High,
+}
