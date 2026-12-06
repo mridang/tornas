@@ -38,3 +38,9 @@ impl Shape for Square {
         String::from("square")
     }
 }
+
+/// Sealing module.
+pub mod private {
+    /// Marker for sealed traits.
+    pub trait Sealed {}
+}
