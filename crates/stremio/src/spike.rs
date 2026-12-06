@@ -74,11 +74,15 @@ pub fn shared() -> Shared {
 pub trait Source {
     /// Limit.
     const LIMIT: u8 = 3;
+    /// Identifier.
+    const ID: u8;
     /// Reads a value.
     fn read(&self) -> u8;
 }
 
 impl Source for Mode {
+    const ID: u8 = 1;
+
     fn read(&self) -> u8 {
         1
     }
