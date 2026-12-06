@@ -6,7 +6,7 @@ pub fn ping() -> u32 {
 }
 
 /// Returns two.
-pub fn pong() -> u32 {
+fn pong() -> u32 {
     2
 }
 
