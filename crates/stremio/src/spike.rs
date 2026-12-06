@@ -35,6 +35,6 @@ pub enum Rank {
 }
 
 /// A cap.
-pub async fn cap() -> u8 {
+pub fn cap() -> u8 {
     5
 }
