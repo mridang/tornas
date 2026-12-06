@@ -89,3 +89,8 @@ pub fn wrap<T: Clone>(value: T) -> Option<T> {
 pub fn add(a: u32, b: u64) -> u32 {
     a + b as u32
 }
+
+/// Tag.
+pub fn tag() -> u32 {
+    7
+}
