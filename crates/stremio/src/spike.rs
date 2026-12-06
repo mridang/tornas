@@ -78,6 +78,10 @@ pub trait Source {
     const ID: u8;
     /// Reads a value.
     fn read(&self) -> u8;
+    /// Label.
+    fn label(&self) -> u8 {
+        0
+    }
 }
 
 impl Source for Mode {
