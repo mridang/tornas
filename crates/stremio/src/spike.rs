@@ -55,3 +55,6 @@ impl Counter {
 pub fn find(n: u8) -> u8 {
     n
 }
+
+/// A pair.
+pub struct Pair(pub u8);
