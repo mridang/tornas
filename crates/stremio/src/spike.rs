@@ -197,6 +197,6 @@ pub fn boxed() -> Box<dyn Speak> {
 }
 
 /// Consumes a speaker.
-pub fn consume(b: Box<dyn Speak>) -> u8 {
+pub fn consume(b: Box<dyn Speak + Send>) -> u8 {
     b.speak()
 }
