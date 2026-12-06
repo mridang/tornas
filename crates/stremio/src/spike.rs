@@ -30,6 +30,6 @@ pub fn mode() -> Mode {
 /// A rank.
 #[repr(u8)]
 pub enum Rank {
-    Low = 2,
-    High = 1,
+    Low = 1,
+    High = 2,
 }
