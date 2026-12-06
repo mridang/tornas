@@ -20,3 +20,9 @@ pub trait Shape {
 pub struct Square {
     pub side: f64,
 }
+
+impl Shape for Square {
+    fn area(&self) -> f64 {
+        self.side * self.side
+    }
+}
