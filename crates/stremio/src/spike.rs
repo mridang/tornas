@@ -84,3 +84,8 @@ pub enum Code {
 pub fn wrap<T: Clone>(value: T) -> Option<T> {
     Some(value)
 }
+
+/// Adds.
+pub fn add(a: u32) -> u32 {
+    a
+}
