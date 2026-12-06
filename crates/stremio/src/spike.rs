@@ -17,7 +17,7 @@ pub(crate) fn pong() -> u32 {
     2
 }
 
-/// A mode.
+/// A mode of operation.
 pub enum Mode {
     Fast,
     Slow,
