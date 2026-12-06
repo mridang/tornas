@@ -9,3 +9,8 @@ pub fn ping() -> u32 {
 pub fn pong() -> u32 {
     2
 }
+
+/// A closed shape.
+pub trait Shape {
+    fn area(&self) -> f64;
+}
