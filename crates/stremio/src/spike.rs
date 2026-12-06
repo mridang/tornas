@@ -9,3 +9,8 @@ pub fn ping() -> u32 {
 fn inner() -> u32 {
     1
 }
+
+/// Returns two.
+pub fn pong() -> u32 {
+    2
+}
