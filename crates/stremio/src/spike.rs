@@ -72,3 +72,10 @@ pub enum Level {
     Mid,
     High,
 }
+
+/// A code.
+#[repr(u8)]
+pub enum Code {
+    A = 1,
+    B = 2,
+}
