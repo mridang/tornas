@@ -99,7 +99,7 @@ impl Source for Mode {
 }
 
 /// A gem.
-#[derive(Debug, PartialEq, Default, Hash)]
+#[derive(Debug, Default, Hash)]
 pub struct Gem {
     pub w: u8,
 }
