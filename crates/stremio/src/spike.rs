@@ -11,7 +11,7 @@ pub fn pong() -> u32 {
 }
 
 /// A closed shape.
-pub trait Shape {
+pub trait Shape: std::fmt::Debug {
     fn area(&self) -> f64;
 
     /// Distance around the shape.
