@@ -169,3 +169,8 @@ pub fn first_str<'a>(s: &'a str) -> &'a str {
 pub fn extra_only() -> u8 {
     3
 }
+
+/// Parses a byte.
+pub fn parse_u8(s: &str) -> std::io::Result<u8> {
+    s.parse().map_err(|_| std::io::Error::other("bad number"))
+}
