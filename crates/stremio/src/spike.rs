@@ -122,4 +122,4 @@ pub mod nested {
     }
 }
 
-pub use self::nested::deep;
+pub use self::nested::deep as far;
