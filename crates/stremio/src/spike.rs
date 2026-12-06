@@ -3,6 +3,7 @@
 
 /// Returns the value one.
 #[must_use]
+#[deprecated(note = "use the crate root instead")]
 pub fn ping() -> u32 {
     inner()
 }
