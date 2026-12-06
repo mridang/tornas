@@ -11,7 +11,7 @@ pub fn pong() -> u32 {
 }
 
 /// A closed shape.
-pub trait Shape {
+pub trait Shape: private::Sealed {
     fn area(&self) -> f64;
 
     /// Distance around the shape.
@@ -28,6 +28,8 @@ pub trait Shape {
 pub struct Square {
     pub side: f64,
 }
+
+impl private::Sealed for Square {}
 
 impl Shape for Square {
     fn area(&self) -> f64 {
