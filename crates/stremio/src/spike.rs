@@ -141,9 +141,6 @@ pub struct Cursor {
 }
 
 /// Keeps a value.
-pub fn keep<T>(t: T) -> T
-where
-    T: Clone,
-{
+pub fn keep<T>(t: T) -> T {
     t
 }
