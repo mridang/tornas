@@ -53,7 +53,7 @@ pub fn secret() -> u32 {
 
 impl Square {
     /// Scales the side.
-    pub fn scale(&self, k: f64) -> f64 {
-        self.side * k
+    pub fn scale(k: f64) -> f64 {
+        k
     }
 }
