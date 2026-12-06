@@ -33,3 +33,8 @@ pub enum Rank {
     Low = 1,
     High = 2,
 }
+
+/// A cap.
+pub fn cap() -> u8 {
+    5
+}
