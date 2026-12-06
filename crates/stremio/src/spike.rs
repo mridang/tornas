@@ -24,7 +24,6 @@ pub trait Shape: private::Sealed {
 }
 
 /// A square.
-#[derive(Debug)]
 pub struct Square {
     pub side: f64,
 }
