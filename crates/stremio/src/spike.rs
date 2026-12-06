@@ -162,3 +162,9 @@ pub fn show(t: impl std::fmt::Display) -> String {
 pub fn first_str<'a>(s: &'a str) -> &'a str {
     s
 }
+
+/// Only with the extra feature.
+#[cfg(feature = "extra")]
+pub fn extra_only() -> u8 {
+    3
+}
