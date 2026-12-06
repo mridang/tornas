@@ -171,8 +171,8 @@ pub fn extra_only() -> u8 {
 }
 
 /// Parses a byte.
-pub fn parse_u8(s: &str) -> std::io::Result<u8> {
-    s.parse().map_err(|_| std::io::Error::other("bad number"))
+pub fn parse_u8(s: &str) -> Result<u8, ParseErr> {
+    s.parse().map_err(|_| ParseErr)
 }
 
 /// A parse failure.
