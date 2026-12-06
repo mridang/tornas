@@ -136,7 +136,6 @@ pub struct Buf<const N: usize> {
 }
 
 /// A cursor.
-pub struct Cursor<'a> {
+pub struct Cursor {
     pub pos: usize,
-    _s: std::marker::PhantomData<&'a ()>,
 }
