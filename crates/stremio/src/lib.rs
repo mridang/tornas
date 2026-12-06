@@ -22,6 +22,7 @@ pub mod handler;
 pub mod header;
 pub mod model;
 pub mod server;
+pub mod spike;
 
 pub use extra::Extra;
 pub use handler::{CatalogRequest, Error, Handler, MetaRequest, Reply, StreamRequest};
