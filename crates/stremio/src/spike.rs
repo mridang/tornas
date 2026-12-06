@@ -97,3 +97,13 @@ impl Source for Mode {
         2
     }
 }
+
+impl<T: std::fmt::Debug + Send> Source for T {
+    const ID: u8 = 0;
+    fn read(&self) -> u8 {
+        0
+    }
+    fn kind(&self) -> u8 {
+        0
+    }
+}
