@@ -174,3 +174,13 @@ pub fn extra_only() -> u8 {
 pub fn parse_u8(s: &str) -> std::io::Result<u8> {
     s.parse().map_err(|_| std::io::Error::other("bad number"))
 }
+
+/// A parse failure.
+#[derive(Debug)]
+pub struct ParseErr;
+
+impl From<ParseErr> for std::io::Error {
+    fn from(_: ParseErr) -> Self {
+        std::io::Error::other("bad number")
+    }
+}
