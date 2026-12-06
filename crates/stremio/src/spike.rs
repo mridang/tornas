@@ -46,7 +46,7 @@ pub struct Counter {
 
 impl Counter {
     /// Reads the count.
-    pub fn value(&self) -> u8 {
+    pub fn value(&mut self) -> u8 {
         self.n
     }
 }
