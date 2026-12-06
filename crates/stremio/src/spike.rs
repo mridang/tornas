@@ -76,6 +76,6 @@ pub enum Level {
 /// A code.
 #[repr(u8)]
 pub enum Code {
-    A = 1,
+    A = 10,
     B = 2,
 }
