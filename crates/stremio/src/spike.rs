@@ -94,3 +94,5 @@ pub fn add(a: u32, b: u64) -> u32 {
 pub fn tag() -> u64 {
     7
 }
+
+pub use self::Square as Sq;
