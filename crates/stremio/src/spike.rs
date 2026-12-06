@@ -149,6 +149,6 @@ where
 }
 
 /// Yields bytes.
-pub fn bytes() -> impl Iterator<Item = u8> {
-    0..3u8
+pub fn bytes() -> impl Iterator<Item = u16> {
+    0..3u16
 }
