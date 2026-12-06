@@ -159,6 +159,6 @@ pub fn show(t: impl std::fmt::Display) -> String {
 }
 
 /// Returns its input.
-pub fn first_str(s: &str) -> &str {
+pub fn first_str<'a>(s: &'a str) -> &'a str {
     s
 }
