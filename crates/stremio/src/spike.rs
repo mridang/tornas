@@ -157,3 +157,8 @@ pub fn bytes() -> std::ops::Range<u16> {
 pub fn show(t: impl std::fmt::Display) -> String {
     t.to_string()
 }
+
+/// Returns its input.
+pub fn first_str(s: &str) -> &str {
+    s
+}
