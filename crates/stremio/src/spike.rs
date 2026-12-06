@@ -113,3 +113,13 @@ pub fn gem() -> Gem {
 pub enum Step {
     Up(u8, u8),
 }
+
+/// Nested items.
+pub mod nested {
+    /// Deep value.
+    pub fn deep() -> u8 {
+        9
+    }
+}
+
+pub use self::nested::deep;
