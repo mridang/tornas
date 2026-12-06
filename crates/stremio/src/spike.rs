@@ -71,7 +71,7 @@ pub fn shared() -> Shared {
 }
 
 /// A source.
-pub trait Source {
+pub trait Source: Send {
     /// Limit.
     const LIMIT: u8 = 3;
     /// Identifier.
