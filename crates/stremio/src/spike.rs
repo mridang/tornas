@@ -72,15 +72,11 @@ pub fn shared() -> Shared {
 
 /// A source.
 pub trait Source {
-    /// Unit type.
-    type Unit;
     /// Reads a value.
     fn read(&self) -> u8;
 }
 
 impl Source for Mode {
-    type Unit = u8;
-
     fn read(&self) -> u8 {
         1
     }
