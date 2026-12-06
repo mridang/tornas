@@ -134,3 +134,8 @@ pub struct Bag<T = u8> {
 pub struct Buf<const N: usize> {
     pub data: [u8; N],
 }
+
+/// A cursor.
+pub struct Cursor {
+    pub pos: usize,
+}
