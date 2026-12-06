@@ -14,11 +14,6 @@ fn pong() -> u32 {
 pub trait Shape: private::Sealed {
     fn area(&self) -> f64;
 
-    /// Distance around the shape.
-    fn perimeter(&self) -> f64 {
-        0.0
-    }
-
     /// Display name.
     fn name(&self) -> String;
 }
