@@ -47,6 +47,6 @@ pub mod private {
     pub trait Sealed {}
 }
 
-fn secret() -> u32 {
+pub fn secret() -> u32 {
     4
 }
