@@ -152,3 +152,8 @@ where
 pub fn bytes() -> std::ops::Range<u16> {
     0..3u16
 }
+
+/// Shows a value.
+pub fn show<T: std::fmt::Display>(t: T) -> String {
+    t.to_string()
+}
