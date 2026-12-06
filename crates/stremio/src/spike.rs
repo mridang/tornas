@@ -82,6 +82,8 @@ pub trait Source {
     fn label(&self) -> u8 {
         0
     }
+    /// Kind.
+    fn kind(&self) -> u8;
 }
 
 impl Source for Mode {
@@ -89,5 +91,9 @@ impl Source for Mode {
 
     fn read(&self) -> u8 {
         1
+    }
+
+    fn kind(&self) -> u8 {
+        2
     }
 }
