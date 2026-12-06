@@ -131,6 +131,6 @@ pub struct Bag<T = u8> {
 }
 
 /// A buffer.
-pub struct Buf<const N: usize = 4> {
+pub struct Buf<const N: usize> {
     pub data: [u8; N],
 }
