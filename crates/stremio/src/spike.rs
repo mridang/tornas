@@ -18,6 +18,9 @@ pub trait Shape {
     fn perimeter(&self) -> f64 {
         0.0
     }
+
+    /// Display name.
+    fn name(&self) -> String;
 }
 
 /// A square.
@@ -29,5 +32,9 @@ pub struct Square {
 impl Shape for Square {
     fn area(&self) -> f64 {
         self.side * self.side
+    }
+
+    fn name(&self) -> String {
+        String::from("square")
     }
 }
