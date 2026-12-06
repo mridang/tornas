@@ -112,5 +112,4 @@ pub fn gem() -> Gem {
 /// A step.
 pub enum Step {
     Up(u8, u8),
-    Down,
 }
