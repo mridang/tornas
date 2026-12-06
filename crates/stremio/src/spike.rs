@@ -69,3 +69,15 @@ pub struct Shared {
 pub fn shared() -> Shared {
     Shared { n: 1, cell: std::cell::Cell::new(0) }
 }
+
+/// A source.
+pub trait Source {
+    /// Reads a value.
+    fn read(&self) -> u8;
+}
+
+impl Source for Mode {
+    fn read(&self) -> u8 {
+        1
+    }
+}
