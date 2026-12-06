@@ -11,6 +11,6 @@ fn inner() -> u32 {
 }
 
 /// Returns two.
-pub fn pong() -> u32 {
+pub(crate) fn pong() -> u32 {
     2
 }
