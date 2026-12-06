@@ -91,6 +91,6 @@ pub fn add(a: u32, b: u64) -> u32 {
 }
 
 /// Tag.
-pub fn tag() -> u32 {
+pub fn tag() -> u64 {
     7
 }
