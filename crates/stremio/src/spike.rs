@@ -190,3 +190,8 @@ impl Speak for Mode {
         1
     }
 }
+
+/// Boxes a speaker.
+pub fn boxed() -> Box<dyn Speak> {
+    Box::new(Mode::Fast)
+}
