@@ -95,4 +95,3 @@ pub fn tag() -> u64 {
     7
 }
 
-pub use self::Square as Sq;
