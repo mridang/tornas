@@ -195,3 +195,8 @@ impl Speak for Mode {
 pub fn boxed() -> Box<dyn Speak> {
     Box::new(Mode::Fast)
 }
+
+/// Consumes a speaker.
+pub fn consume(b: Box<dyn Speak>) -> u8 {
+    b.speak()
+}
