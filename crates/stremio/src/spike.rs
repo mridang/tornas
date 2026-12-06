@@ -50,3 +50,10 @@ pub mod private {
 pub fn secret() -> u32 {
     4
 }
+
+impl Square {
+    /// Scales the side.
+    pub fn scale(&self, k: f64) -> f64 {
+        self.side * k
+    }
+}
