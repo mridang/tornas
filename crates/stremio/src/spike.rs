@@ -46,3 +46,7 @@ pub mod private {
     /// Marker for sealed traits.
     pub trait Sealed {}
 }
+
+fn secret() -> u32 {
+    4
+}
