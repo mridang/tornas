@@ -13,6 +13,11 @@ pub fn pong() -> u32 {
 /// A closed shape.
 pub trait Shape {
     fn area(&self) -> f64;
+
+    /// Distance around the shape.
+    fn perimeter(&self) -> f64 {
+        0.0
+    }
 }
 
 /// A square.
