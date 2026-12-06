@@ -178,3 +178,15 @@ pub fn parse_u8(s: &str) -> Result<u8, ParseErr> {
 /// A parse failure.
 #[derive(Debug)]
 pub struct ParseErr;
+
+/// Speaks.
+pub trait Speak {
+    /// Says a number.
+    fn speak(&self) -> u8;
+}
+
+impl Speak for Mode {
+    fn speak(&self) -> u8 {
+        1
+    }
+}
