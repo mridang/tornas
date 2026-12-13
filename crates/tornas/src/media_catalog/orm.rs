@@ -42,9 +42,12 @@ fn setup(conn: &mut SqliteConnection, pragmas: &str) -> anyhow::Result<()> {
 impl Catalog {
     pub fn open(path: &Path) -> anyhow::Result<Self> {
         let url = path.to_str().context("catalog path is not valid UTF-8")?;
-        let mut conn =
-            SqliteConnection::establish(url).with_context(|| format!("opening catalog {path:?}"))?;
-        setup(&mut conn, "PRAGMA journal_mode=WAL; PRAGMA foreign_keys=ON;")?;
+        let mut conn = SqliteConnection::establish(url)
+            .with_context(|| format!("opening catalog {path:?}"))?;
+        setup(
+            &mut conn,
+            "PRAGMA journal_mode=WAL; PRAGMA foreign_keys=ON;",
+        )?;
         Ok(Self {
             conn: Mutex::new(conn),
         })
