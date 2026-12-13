@@ -35,8 +35,6 @@ jobs:
       # cargo-audit's dependencies need a newer rustc than the runner image ships.
       - name: Setup Rust
         uses: actions-rust-lang/setup-rust-toolchain@v2
-        with:
-          toolchain: stable
 
       # Advisory ignores (with rationale) live in `.cargo/audit.toml`, which
       # the rustsec/audit-check action discovers automatically.
