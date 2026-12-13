@@ -25,9 +25,6 @@ jobs:
 
       - name: Setup Rust
         uses: actions-rust-lang/setup-rust-toolchain@v2
-        with:
-          toolchain: stable
-          components: clippy
 
       - name: Install build deps
         run: sudo apt-get update && sudo apt-get install -y cmake
