@@ -42,7 +42,9 @@ jobs:
       # cargo-zigbuild, which carries its own toolchain (no cross target or
       # musl linker needed here, and no QEMU — zigbuild cross-compiles).
       - name: Setup Rust
-        uses: dtolnay/rust-toolchain@stable
+        uses: actions-rust-lang/setup-rust-toolchain@v2
+        with:
+          toolchain: stable
 
       # Multi-platform `docker buildx build` (run internally by
       # @mridang/semantic-release-oci) needs a container-driver builder; the
