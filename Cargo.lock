@@ -999,7 +999,7 @@ dependencies = [
 
 [[package]]
 name = "dlna"
-version = "1.1.0"
+version = "2.0.0"
 dependencies = [
  "librqbit-upnp-serve",
  "mime_guess",
@@ -2510,7 +2510,7 @@ checksum = "47e1ffaa40ddd1f3ed91f717a33c8c0ee23fff369e3aa8772b9605cc1d22f4c3"
 
 [[package]]
 name = "mdns"
-version = "1.1.0"
+version = "2.0.0"
 dependencies = [
  "anyhow",
  "mdns-sd",
@@ -4098,7 +4098,7 @@ dependencies = [
 
 [[package]]
 name = "service"
-version = "1.1.0"
+version = "2.0.0"
 dependencies = [
  "anyhow",
  "axum",
@@ -4299,7 +4299,7 @@ checksum = "a2eb9349b6444b326872e140eb1cf5e7c522154d69e7a0ffb0fb81c06b37543f"
 
 [[package]]
 name = "stremio"
-version = "1.1.0"
+version = "2.0.0"
 dependencies = [
  "anyhow",
  "axum",
@@ -4590,7 +4590,7 @@ checksum = "fd3ca314f692efd6c868f8408f53fe444634a845f96c028b97d35f6a1f79f0ee"
 
 [[package]]
 name = "tmdb"
-version = "1.1.0"
+version = "2.0.0"
 dependencies = [
  "anyhow",
  "reqwest 0.13.5",
@@ -4765,7 +4765,7 @@ dependencies = [
 
 [[package]]
 name = "tornas"
-version = "1.1.0"
+version = "2.0.0"
 dependencies = [
  "anyhow",
  "axum",
