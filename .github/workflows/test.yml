@@ -21,20 +21,20 @@ jobs:
         uses: mridang/action-runner-common@v1
 
       - name: Checkout code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Setup Rust
         uses: actions-rust-lang/setup-rust-toolchain@v2
         with:
           toolchain: stable
 
-      - name: Install cargo-nextest
+      - name: Install Dependencies
         run: cargo install cargo-nextest --locked
 
       - name: Run Tests
         run: cargo nextest run --workspace --locked --profile ci
 
-      - name: Generate test report
+      - name: Generate coverage report
         if: always()
         uses: mridang/action-test-reporter@v3
         with:
