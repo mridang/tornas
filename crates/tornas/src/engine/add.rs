@@ -60,8 +60,8 @@ impl Engine {
                 // A movie that cannot fit within the disk budget is a refusal, not an
                 // internal error (matched on the eviction planner's message).
                 let msg = format!("{e:#}");
-                let refused = msg.contains("evictable space")
-                    || msg.contains("larger than the whole budget");
+                let refused =
+                    msg.contains("evictable space") || msg.contains("larger than the whole budget");
                 crate::engine::metrics::add(if refused { "refused" } else { "error" });
             }
         }

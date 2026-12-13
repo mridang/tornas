@@ -126,7 +126,12 @@ fn content_type_and_id(params: &RawPathParams) -> Option<(ContentType, String)> 
     Some((content_type, id))
 }
 
-async fn catalog<H>(State(m): Shared<H>, params: RawPathParams, host: Option<TypedHeader<Host>>, proto: Option<TypedHeader<ForwardedProto>>) -> Response
+async fn catalog<H>(
+    State(m): Shared<H>,
+    params: RawPathParams,
+    host: Option<TypedHeader<Host>>,
+    proto: Option<TypedHeader<ForwardedProto>>,
+) -> Response
 where
     H: Handler,
 {
@@ -145,7 +150,12 @@ where
     reply(m.addon.handler.catalog(req).await)
 }
 
-async fn meta<H>(State(m): Shared<H>, params: RawPathParams, host: Option<TypedHeader<Host>>, proto: Option<TypedHeader<ForwardedProto>>) -> Response
+async fn meta<H>(
+    State(m): Shared<H>,
+    params: RawPathParams,
+    host: Option<TypedHeader<Host>>,
+    proto: Option<TypedHeader<ForwardedProto>>,
+) -> Response
 where
     H: Handler,
 {
@@ -160,7 +170,12 @@ where
     reply(m.addon.handler.meta(req).await)
 }
 
-async fn stream<H>(State(m): Shared<H>, params: RawPathParams, host: Option<TypedHeader<Host>>, proto: Option<TypedHeader<ForwardedProto>>) -> Response
+async fn stream<H>(
+    State(m): Shared<H>,
+    params: RawPathParams,
+    host: Option<TypedHeader<Host>>,
+    proto: Option<TypedHeader<ForwardedProto>>,
+) -> Response
 where
     H: Handler,
 {
