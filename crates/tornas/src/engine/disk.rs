@@ -76,7 +76,7 @@ impl Engine {
         // is plugged back in never shows up here. When the host has it mounted
         // again, let systemd start a fresh process that sees it.
         if !ok
-            && crate::systemd::is_managed()
+            && crate::systemd::is_supervised()
             && crate::utils::mount::host_has_disk(&self.opts.data_dir)
         {
             let _ = self

@@ -67,7 +67,6 @@ impl Engine {
         let tmdb = Tmdb::new(
             &opts.tmdb_base_url,
             opts.tmdb_token.clone(),
-            opts.tmdb_api_key.clone(),
         );
         if tmdb.is_none() {
             warn!("no TMDB credentials: movies will be catalogued by IMDb id only");

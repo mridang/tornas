@@ -24,17 +24,12 @@ use tracing::{info, warn};
 
 /// The exit code used when we ask systemd for a restart. `EX_TEMPFAIL` from
 /// sysexits.h: the work is fine, the environment was temporarily not.
-pub const EXIT_RESTART: i32 = 75;
+pub const EXIT_RESTART: i32 = 76;
 
 /// Whether systemd started this process. `INVOCATION_ID` is set for every unit,
 /// including ones that are not `Type=notify`.
-pub fn is_managed() -> bool {
+pub fn is_supervised() -> bool {
     std::env::var_os("INVOCATION_ID").is_some()
-}
-
-/// Whether systemd is listening for notifications (`Type=notify`).
-pub fn notify_socket_present() -> bool {
-    std::env::var_os("NOTIFY_SOCKET").is_some()
 }
 
 /// The service is up and serving requests.
@@ -43,8 +38,8 @@ pub fn ready() {
 }
 
 /// One line of human-readable state, shown by `systemctl status`.
-pub fn status(line: &str) {
-    let _ = sd_notify::notify(&[NotifyState::Status(line)]);
+pub fn status(line: String) {
+    let _ = sd_notify::notify(&[NotifyState::Status(&line)]);
 }
 
 /// Shutting down on purpose, so systemd does not treat the exit as a failure.
@@ -60,9 +55,9 @@ pub fn watchdog_interval() -> Option<Duration> {
 /// Leave the process so systemd starts a fresh one. Only does anything when
 /// systemd is managing us — elsewhere killing ourselves would just stop the
 /// service.
-pub fn restart_me(why: &str) -> bool {
-    if !is_managed() {
-        return false;
+pub fn restart_me(why: &str) -> i32 {
+    if !is_supervised() {
+        return 0;
     }
     warn!("{why}; restarting");
     stopping();

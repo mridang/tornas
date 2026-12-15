@@ -29,7 +29,6 @@ pub struct TmdbMovie {
     pub year: Option<i32>,
     pub overview: Option<String>,
     pub poster_url: Option<String>,
-    pub backdrop_url: Option<String>,
     pub runtime_min: Option<i64>,
     pub genres: Vec<String>,
     pub rating: Option<f64>,
@@ -93,7 +92,6 @@ impl MovieDetails {
                 .and_then(|d| d.get(..4)?.parse().ok()),
             overview: self.overview.filter(|o| !o.is_empty()),
             poster_url: image(self.poster_path, "w500"),
-            backdrop_url: image(self.backdrop_path, "w1280"),
             // TMDB sends 0 for "unknown", which is not a runtime.
             runtime_min: self.runtime.filter(|r| *r > 0),
             genres: self.genres.into_iter().map(|g| g.name).collect(),
@@ -106,14 +104,10 @@ impl MovieDetails {
 impl Tmdb {
     /// `None` when no credentials were configured, which is a supported way to run:
     /// movies are then catalogued by IMDb id alone.
-    pub fn new(base_url: &str, token: Option<String>, api_key: Option<String>) -> Option<Self> {
-        let auth = match (
-            token.filter(|s| !s.is_empty()),
-            api_key.filter(|s| !s.is_empty()),
-        ) {
-            (Some(t), _) => Auth::Bearer(t),
-            (None, Some(k)) => Auth::ApiKey(k),
-            (None, None) => return None,
+    pub fn new(base_url: &str, token: Option<String>) -> Option<Self> {
+        let auth = match token.filter(|s| !s.is_empty()) {
+            Some(t) => Auth::Bearer(t),
+            None => return None,
         };
         Some(Self {
             client: reqwest::Client::builder()
@@ -159,7 +153,8 @@ impl Tmdb {
     }
 
     /// Look a movie up by IMDb id: one call to resolve the id, one for the details.
-    pub async fn find_by_imdb(&self, imdb_id: &str) -> anyhow::Result<TmdbMovie> {
+    pub async fn find_by_imdb(&self, imdb_id: String) -> anyhow::Result<TmdbMovie> {
+        let imdb_id = imdb_id.as_str();
         let found: FindResponse = self
             .get(
                 &format!("/find/{imdb_id}"),

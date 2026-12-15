@@ -122,7 +122,7 @@ impl Engine {
         let (movie, raw) = match self.library.tmdb() {
             Some(t) => {
                 let m = t
-                    .find_by_imdb(&imdb_id)
+                    .find_by_imdb(imdb_id.clone())
                     .await
                     .inspect_err(|_| crate::engine::metrics::tmdb_error())?;
                 (
@@ -133,7 +133,7 @@ impl Engine {
                         year: m.year,
                         overview: m.overview,
                         poster_url: m.poster_url,
-                        backdrop_url: m.backdrop_url,
+                        backdrop_url: None,
                         runtime_min: m.runtime_min,
                         genres: m.genres,
                         rating: m.rating,

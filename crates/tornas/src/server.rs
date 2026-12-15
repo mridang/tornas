@@ -203,7 +203,7 @@ async fn status_loop(engine: Arc<Engine>) {
                 utils::human_rate(st.session.upload_bps),
                 st.session.peers_live
             );
-            crate::systemd::status(&line);
+            crate::systemd::status(line.clone());
         }
     }
 }

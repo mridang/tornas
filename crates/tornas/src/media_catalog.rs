@@ -138,7 +138,7 @@ impl MediaEntry {
             title: m.title.clone(),
             year: m.year,
             poster: m.poster_url.clone(),
-            backdrop: m.backdrop_url.clone(),
+            backdrop: None,
             genres: m.genres.clone(),
             rating: m.rating,
             overview: m.overview.clone(),

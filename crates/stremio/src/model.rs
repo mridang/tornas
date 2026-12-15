@@ -196,7 +196,6 @@ pub struct MetaPreview {
 pub enum PosterShape {
     Square,
     Poster,
-    Landscape,
 }
 
 /// The full metadata object, returned by `/meta`.

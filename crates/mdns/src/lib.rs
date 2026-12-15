@@ -49,7 +49,7 @@ impl Service {
     }
 
     /// The name this service answers to, e.g. `tornas.local`.
-    pub fn hostname(&self) -> String {
+    pub fn host_name(&self) -> String {
         format!("{}.local", self.instance)
     }
 
@@ -66,12 +66,11 @@ impl Service {
             .context("registering mDNS service")?;
         info!(
             "mDNS: advertising http://{}:{}/",
-            self.hostname(),
+            self.host_name(),
             self.port
         );
         Ok(Advertisement {
             daemon,
-            hostname: self.hostname(),
         })
     }
 
@@ -107,7 +106,6 @@ impl Service {
 /// A live announcement. Dropping it withdraws the service from the network.
 pub struct Advertisement {
     daemon: ServiceDaemon,
-    pub hostname: String,
 }
 
 impl Drop for Advertisement {
@@ -178,7 +176,7 @@ mod tests {
     #[test]
     fn a_service_knows_the_name_it_will_answer_to() {
         let s = Service::new("_http._tcp.local.", "Living Room", 3030).unwrap();
-        assert_eq!(s.hostname(), "living-room.local");
+        assert_eq!(s.host_name(), "living-room.local");
     }
 
     #[test]
